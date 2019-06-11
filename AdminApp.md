@@ -14,7 +14,7 @@ Here we have a little flow description to give a glimpse overview of what we are
 
 When the app is started, the user is forced to log in. There is no way out but closing the window:
 
-![AdminApp-Login](Resources\AdminApp-Login.png)
+![AdminApp-Login](Resources/AdminApp-Login.png)
 
 You can enter all known credentials, which are:
 
