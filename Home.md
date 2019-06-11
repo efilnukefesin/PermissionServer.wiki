@@ -13,7 +13,6 @@ We will see some central challenges and questions around this topic, which can o
 [Example Setup]: ExampleSetup.md
 [AdminApp]: AdminApp.md
 [Flows]: Flows.md
-[Configuration]: Configuration.md
 [Functions]: Functions.md
 [FAQ]: FAQ.md
 
