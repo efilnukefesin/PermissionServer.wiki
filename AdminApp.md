@@ -21,6 +21,8 @@ You can enter all known credentials, which are:
 - admin - admin (full blown user with all rights)
 - bob - bob (basically may see himself)
 - alice - alice (basically may see himself)
+- tom - tom (has no permissions but will be logged)
+- bob2- bob2 (has no permissions but will be logged)
 
 You can see some interesting things here, starting point in the code is (surprise, surprise) the App.xaml.cs:
 
